@@ -1,13 +1,42 @@
 # Changelog
 
-## 2026-11-03
+## 2026-12-17
 
 [dev]
 
 - [associated PR](https://github.com/saritasa-nest/saritasa-devops-helm-charts/pull/205)
 - Update Tekton pipelines chart to 2.2.29-dev.1
 - Disable `set -x` command tracing in the `git-clone` task by default (`verbose` param now defaults to `false`), so clone output (e.g. `git-clone-gitops-repository`) is as clean as other tasks
-- When `verbose: "true"` is set explicitly, tracing is limited to the git commands (`set -x` ... `set +x`) instead of the whole script
+- When `verbose: "true"` is set explicitly, tracing is limited to the git commands (`set -x` ... `set +x`) instead of the whole script17
+
+## 2026-12-07
+
+[dev]
+
+- [associated PR](https://github.com/saritasa-nest/saritasa-devops-helm-charts/pull/209)
+- update `eol-prometheus-exporter` chart to use the `v1.2.1` image
+
+## 2026-11-25
+
+[dev]
+
+- [associated PR](https://github.com/saritasa-nest/saritasa-devops-helm-charts/pull/208)
+- Add `buildkit_env_vars_secret` to the BuildKit pipeline
+
+## 2026-11-11
+
+[dev]
+
+- [associated PR](https://github.com/saritasa-nest/saritasa-devops-helm-charts/pull/206)
+- Switch WordPress apache-exporter sidecar from archived `bitnamilegacy/apache-exporter` to upstream `quay.io/lusitaniae/apache-exporter:v1.1.1` pinned by digest
+- Update Tekton apps chart to 2.1.13
+
+## 2026-11-06
+
+[dev]
+
+- [associated PR](https://github.com/saritasa-nest/saritasa-devops-helm-charts/pull/203)
+- Update Tekton apps chart to 2.1.12
 
 ## 2026-10-14
 

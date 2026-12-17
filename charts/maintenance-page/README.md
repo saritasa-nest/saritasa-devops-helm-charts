@@ -35,7 +35,7 @@ maintenance-page
 
 ## Maintainers
 
-| Name | Email | Url |
+| Name | Email | URL |
 | ---- | ------ | --- |
 | Saritasa | <nospam@saritasa.com> | <https://www.saritasa.com/> |
 
