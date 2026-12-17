@@ -35,7 +35,7 @@ saritasa-tekton-pipelines
 
 ## Maintainers
 
-| Name | Email | URL |
+| Name | Email | Url |
 | ---- | ------ | --- |
 | Saritasa |  | <https://www.saritasa.com/> |
 

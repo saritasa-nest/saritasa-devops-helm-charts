@@ -35,7 +35,7 @@ opsgenie-heartbeat
 
 ## Maintainers
 
-| Name | Email | URL |
+| Name | Email | Url |
 | ---- | ------ | --- |
 | Saritasa | <nospam@saritasa.com> | <https://www.saritasa.com/> |
 

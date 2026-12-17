@@ -7,7 +7,7 @@ A Kubernetes's helm chart for a exporter that get information about Kubernetes n
 
 ## Maintainers
 
-| Name | Email | URL |
+| Name | Email | Url |
 | ---- | ------ | --- |
 | Saritasa | <nospam@saritasa.com> | <https://www.saritasa.com/> |
 
