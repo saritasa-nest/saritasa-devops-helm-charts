@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-07
+
+[dev]
+
+- [associated PR](https://github.com/saritasa-nest/saritasa-devops-helm-charts/pull/209)
+- update `eol-prometheus-exporter` chart to use the `v1.2.1` image
+
+## 2026-11-25
+
+[dev]
+
+- [associated PR](https://github.com/saritasa-nest/saritasa-devops-helm-charts/pull/208)
+- Add `buildkit_env_vars_secret` to the BuildKit pipeline
+
 ## 2026-11-16
 
 [dev]
