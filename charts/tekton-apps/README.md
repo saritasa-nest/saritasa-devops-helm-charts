@@ -31,7 +31,7 @@ saritasa-tekton-apps
 
 ## `chart.version`
 
-![Version: 2.1.14-dev.1](https://img.shields.io/badge/Version-2.1.14--dev.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: v0.29.2](https://img.shields.io/badge/AppVersion-v0.29.2-informational?style=flat-square)
+![Version: 2.1.14](https://img.shields.io/badge/Version-2.1.14-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: v0.29.2](https://img.shields.io/badge/AppVersion-v0.29.2-informational?style=flat-square)
 
 ## Maintainers
 
@@ -1545,11 +1545,11 @@ spec:
                   applicationURL: https://xxx.site.url
                   argocd:
                     source:
-                    targetRevision: 16.1.14
+                      targetRevision: 16.1.14
                     destinationNamespace: wordpress
                   wordpress:
                     imageTag: "5.8.1"
-                    repository_ssh_url: "git@github.com:saritasa-nest/xxx-wordpress.git"
+                    repositorySshUrl: "git@github.com:saritasa-nest/xxx-wordpress.git"
                     resources:
                       requests:
                         memory: 512Mi
