@@ -1557,6 +1557,8 @@ spec:
                     commonLabels:
                       tech_stack: php
                       application: wordpress
+                    podAnnotations:
+                      descheduler.alpha.kubernetes.io/prefer-no-eviction: "true"
                     wordpressTablePrefix: "qbf_"
                     existingSecret: xxx-wordpress
                     updateStrategy:
