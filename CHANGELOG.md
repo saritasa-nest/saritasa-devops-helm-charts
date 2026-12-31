@@ -1,5 +1,13 @@
 # Changelog
 
+
+## 2026-12-30
+
+[prod]
+
+- [associated PR](https://github.com/saritasa-nest/saritasa-devops-helm-charts/pull/210)
+- Add a reminder about stale PRs to the Mergeable rules (`.github/mergeable.yml`)
+
 ## 2026-12-17
 
 [dev]
@@ -22,6 +30,14 @@
 
 - [associated PR](https://github.com/saritasa-nest/saritasa-devops-helm-charts/pull/208)
 - Add `buildkit_env_vars_secret` to the BuildKit pipeline
+
+## 2026-11-16
+
+[dev]
+
+- [associated PR](https://github.com/saritasa-nest/saritasa-devops-helm-charts/pull/207)
+- Add `wordpress.podAnnotations` pass-through to the WordPress Argo CD application
+- Update Tekton apps chart to 2.1.14
 
 ## 2026-11-11
 

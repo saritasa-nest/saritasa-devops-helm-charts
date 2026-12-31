@@ -72,3 +72,18 @@ mergeable:
         begins_with:
           match: '### Summary'
           message: 'PR Description should start with the title Summary'
+
+  # Remind about PRs without any activity for 15 days
+  # ! Keep `type` a list, a string is silently ignored:
+  # ! https://github.com/mergeability/mergeable/issues/697
+  - when: schedule.repository
+    name: Stale PR reminder
+    validate:
+      - do: stale
+        days: 15
+        type:
+          - pull_request
+    pass:
+      - do: comment
+        payload:
+          body: This PR has had no activity for 15 days. Is it still relevant?
