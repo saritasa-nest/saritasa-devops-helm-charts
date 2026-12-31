@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-30
+
+[prod]
+
+- [associated PR](https://github.com/saritasa-nest/saritasa-devops-helm-charts/pull/210)
+- Add a reminder about stale PRs to the Mergeable rules (`.github/mergeable.yml`)
+
 ## 2026-12-07
 
 [dev]
