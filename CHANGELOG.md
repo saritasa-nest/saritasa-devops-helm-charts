@@ -1,11 +1,21 @@
 # Changelog
 
+
 ## 2026-12-30
 
 [prod]
 
 - [associated PR](https://github.com/saritasa-nest/saritasa-devops-helm-charts/pull/210)
 - Add a reminder about stale PRs to the Mergeable rules (`.github/mergeable.yml`)
+
+## 2026-12-17
+
+[dev]
+
+- [associated PR](https://github.com/saritasa-nest/saritasa-devops-helm-charts/pull/205)
+- Update Tekton pipelines chart to 2.2.29
+- Disable `set -x` command tracing in the `git-clone` task by default (`verbose` param now defaults to `false`), so clone output (e.g. `git-clone-gitops-repository`) is as clean as other tasks
+- When `verbose: "true"` is set explicitly, tracing is limited to the git commands (`set -x` ... `set +x`) instead of the whole script
 
 ## 2026-12-07
 
